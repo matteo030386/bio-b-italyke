@@ -34,6 +34,7 @@ Sito statico per Bio&B Italyke, country house biosostenibile a Viterbo, sviluppa
 - Il footer mobile centra copyright, link legali e icone social; la favicon usa il logo Italyke bianco su fondo marrone.
 - La lancetta dei secondi degli orologi internazionali usa un'animazione continua e un perno centrale unico, ottimizzati anche per i browser mobili.
 - Il video di apertura usa la nuova ripresa stabilizzata in due passaggi e ottimizzata per il web in H.264, 1080×1694 a 60 fps, con poster dedicato.
+- La hero mostra l'intero fotogramma verticale senza zoom o ritagli; lo spazio laterale è riempito da una versione morbida e sfocata del poster.
 - Il video della pagina gruppi è presentato in un riquadro rettangolare, senza cornice ad arco.
 - `assets/fonts/`: font locali in stile Casa Angelina.
 - `assets/img/logo.png`: logo usato nel menu e nel footer.

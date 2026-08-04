@@ -751,6 +751,8 @@ select {
 }
 
 .hero__video {
+  z-index: 1;
+  object-fit: contain;
   transition: filter 700ms ease, opacity 420ms ease;
 }
 
@@ -773,6 +775,20 @@ select {
 .hero-video {
   overflow: hidden;
   background: var(--ink);
+}
+
+.home-page .hero-video::before {
+  content: "";
+  position: absolute;
+  inset: -28px;
+  background: var(--ink) url("../video/italyke-home-stabilizzato-poster.jpg") center / cover no-repeat;
+  filter: blur(22px) brightness(0.58) saturate(0.82);
+  opacity: 0.78;
+  transform: scale(1.06);
+}
+
+.home-page .hero__video {
+  box-shadow: 0 0 70px rgba(25, 23, 21, 0.28);
 }
 
 .hero-slide {
