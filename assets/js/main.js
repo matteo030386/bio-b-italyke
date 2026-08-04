@@ -397,6 +397,55 @@ if (parallaxElements.length && !prefersReducedMotion.matches && !isSmallViewport
   window.addEventListener("resize", requestParallax);
 }
 
+const worldClocks = Array.from(document.querySelectorAll("[data-world-clock]"));
+
+if (worldClocks.length) {
+  const clockFormatters = new Map();
+
+  const updateWorldClocks = () => {
+    const now = new Date();
+
+    worldClocks.forEach((clock) => {
+      const timeZone = clock.dataset.timeZone;
+      if (!timeZone) return;
+
+      if (!clockFormatters.has(timeZone)) {
+        clockFormatters.set(timeZone, new Intl.DateTimeFormat("it-IT", {
+          timeZone,
+          hour: "2-digit",
+          minute: "2-digit",
+          second: "2-digit",
+          hourCycle: "h23",
+        }));
+      }
+
+      const formatter = clockFormatters.get(timeZone);
+      const parts = Object.fromEntries(
+        formatter.formatToParts(now).filter((part) => part.type !== "literal").map((part) => [part.type, Number(part.value)])
+      );
+      const hour = parts.hour || 0;
+      const minute = parts.minute || 0;
+      const second = parts.second || 0;
+      const face = clock.querySelector(".world-clock__face");
+      const digital = clock.querySelector(".world-clock__digital");
+
+      face?.style.setProperty("--hour-angle", `${(hour % 12) * 30 + minute * 0.5}deg`);
+      face?.style.setProperty("--minute-angle", `${minute * 6 + second * 0.1}deg`);
+      face?.style.setProperty("--second-angle", `${second * 6}deg`);
+
+      if (digital) {
+        digital.textContent = formatter.format(now).slice(0, 5);
+        digital.dateTime = now.toISOString();
+      }
+
+      clock.setAttribute("aria-label", `${clock.dataset.city}: ${formatter.format(now).slice(0, 5)}`);
+    });
+  };
+
+  updateWorldClocks();
+  window.setInterval(updateWorldClocks, 1000);
+}
+
 const contactForm = document.querySelector("[data-contact-form]");
 
 if (contactForm instanceof HTMLFormElement) {
