@@ -30,7 +30,7 @@ Sito statico per Bio&B Italyke, country house biosostenibile a Viterbo, sviluppa
 - Homepage ispirata alla gerarchia fotografica di Casa Angelina: video iniziale senza testo sovrapposto e slider con transizione a maschera, immagini pulite e didascalie editoriali separate sotto la fotografia.
 - Anche le pagine Camere, Esperienze, Gruppi, Tuscia e Contatti separano completamente le fotografie di apertura dai testi, con una transizione a maschera e una fascia editoriale chiara sottostante.
 - La fotografia “Camere 8” apre la pagina Camere e lo slider della homepage; usa sorgenti WebP responsive ad alta qualità fino a 2400 px, ricavate dall'originale 3000×2000 px.
-- Dopo le esperienze in homepage, una fascia “Italyke nel mondo” mostra cinque orologi analogici con l'ora locale reale di Viterbo, New York, Londra, Tokyo e Sydney.
+- Dopo le esperienze in homepage, una fascia “Italyke nel mondo” mostra cinque orologi minimali senza quadrante, con tre lancette e l'ora locale reale di Viterbo, New York, Londra, Tokyo e Sydney.
 - Il footer mobile centra copyright, link legali e icone social; la favicon usa il logo Italyke bianco su fondo marrone.
 - Il video della pagina gruppi è presentato in un riquadro rettangolare, senza cornice ad arco.
 - `assets/fonts/`: font locali in stile Casa Angelina.

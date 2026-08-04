@@ -431,7 +431,8 @@ if (worldClocks.length) {
 
       face?.style.setProperty("--hour-angle", `${(hour % 12) * 30 + minute * 0.5}deg`);
       face?.style.setProperty("--minute-angle", `${minute * 6 + second * 0.1}deg`);
-      face?.style.setProperty("--second-angle", `${second * 6}deg`);
+      /* L'angolo assoluto evita il salto all'indietro tra 59 e 00 secondi. */
+      face?.style.setProperty("--second-angle", `${(now.getTime() / 1000) * 6}deg`);
 
       if (digital) {
         digital.textContent = formatter.format(now).slice(0, 5);
