@@ -1657,55 +1657,55 @@ select {
 
 .page-hero {
   position: relative;
-  min-height: 76svh;
-  display: grid;
-  align-items: end;
+  min-height: 0;
+  display: block;
+  padding-top: 72svh;
   overflow: hidden;
-  color: var(--white);
-  background: var(--ink);
+  color: var(--ink);
+  background: var(--milk);
 }
 
 .page-hero::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(180deg, rgba(25, 23, 21, 0.04), transparent 70%, rgba(25, 23, 21, 0.1));
-  pointer-events: none;
+  content: none;
 }
 
 .page-hero__content {
   position: relative;
   z-index: 1;
-  width: min(calc(100% - 40px), 920px);
-  margin-bottom: 54px;
-  padding: 32px 36px;
-  border: 1px solid rgba(255, 255, 255, 0.24);
-  border-radius: 8px;
-  background: rgba(25, 23, 21, 0.6);
-  box-shadow: 0 22px 65px rgba(0, 0, 0, 0.16);
-  backdrop-filter: blur(9px);
+  width: min(calc(100% - 40px), 1200px);
+  margin: 0 auto;
+  padding: 64px 0 72px;
 }
 
 .page-hero h1 {
   max-width: 900px;
-  color: var(--white);
+  color: var(--ink);
   font-size: 4.2rem;
 }
 
 .page-hero p {
   max-width: 650px;
-  color: rgba(255, 255, 255, 0.94);
+  color: var(--earth);
   font-size: 1.08rem;
   line-height: 1.6;
 }
 
 .page-hero .eyebrow {
-  color: var(--white);
+  color: var(--sage-dark);
 }
 
 .page-hero__image {
+  bottom: auto;
+  height: 72svh;
   transform: translate3d(0, var(--parallax-y, 0px), 0) scale(1.08);
   filter: saturate(1.04) contrast(1.02);
+  animation: pageHeroReveal 1400ms cubic-bezier(0.76, 0, 0.24, 1) both;
+}
+
+.page-hero h1,
+.page-hero p,
+.page-hero .eyebrow {
+  text-shadow: none;
 }
 
 .split-list {
@@ -2166,6 +2166,11 @@ textarea:focus {
   }
 }
 
+@keyframes pageHeroReveal {
+  from { clip-path: inset(0 100% 0 0); }
+  to { clip-path: inset(0 0 0 0); }
+}
+
 @media (min-width: 1180px) {
   .room-stack .room-card__text {
     padding: 24px;
@@ -2560,12 +2565,17 @@ textarea:focus {
   }
 
   .page-hero {
-    min-height: 70svh;
+    min-height: 0;
+    padding-top: 58svh;
   }
 
   .page-hero__content {
-    margin-bottom: 30px;
-    padding: 24px;
+    margin: 0 auto;
+    padding: 42px 0 48px;
+  }
+
+  .page-hero__image {
+    height: 58svh;
   }
 
   .room-card,
