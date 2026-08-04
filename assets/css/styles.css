@@ -2887,4 +2887,26 @@ textarea:focus {
   .world-times__grid::-webkit-scrollbar { display: none; }
   .world-clock { scroll-snap-align: start; }
   .world-clock__face { width: 132px; margin-bottom: 22px; }
+
+  .footer-bottom {
+    width: min(100% - 28px, 1200px);
+    align-items: center;
+    justify-content: center;
+    justify-items: center;
+    gap: 20px;
+    margin-inline: auto;
+    text-align: center;
+  }
+
+  .footer-bottom > span:first-child,
+  .footer-legal,
+  .footer-socials {
+    width: 100%;
+    margin-inline: auto;
+  }
+
+  .footer-legal,
+  .footer-socials {
+    justify-content: center;
+  }
 }
