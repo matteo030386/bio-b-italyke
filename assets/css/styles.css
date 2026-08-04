@@ -701,20 +701,21 @@ select {
   transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.world-clock__hand--hour { height: 25%; transform: translateX(-50%) rotate(var(--hour-angle)); width: 3px; }
-.world-clock__hand--minute { height: 38%; transform: translateX(-50%) rotate(var(--minute-angle)); width: 2px; }
-.world-clock__hand--second { height: 43%; transform: translateX(-50%) rotate(var(--second-angle)); background: var(--sage-light); }
+.world-clock__hand--hour { z-index: 1; height: 25%; transform: translateX(-50%) rotate(var(--hour-angle)); width: 3px; }
+.world-clock__hand--minute { z-index: 2; height: 38%; transform: translateX(-50%) rotate(var(--minute-angle)); width: 2px; }
+.world-clock__hand--second { z-index: 3; height: 44%; width: 2px; transform: translateX(-50%) rotate(var(--second-angle)); background: #d7e0bd; box-shadow: 0 0 8px rgba(215, 224, 189, .28); transition: none; }
 
 .world-clock__pin {
   position: absolute;
+  z-index: 4;
   left: 50%;
   top: 50%;
-  width: 6px;
-  height: 6px;
+  width: 8px;
+  height: 8px;
   border-radius: 50%;
-  background: var(--sage-light);
+  background: #d7e0bd;
   transform: translate(-50%, -50%);
-  box-shadow: 0 0 0 3px var(--ink);
+  box-shadow: 0 0 0 2px var(--ink);
 }
 
 .world-clock h3 {

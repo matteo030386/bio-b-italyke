@@ -32,6 +32,7 @@ Sito statico per Bio&B Italyke, country house biosostenibile a Viterbo, sviluppa
 - La fotografia “Camere 8” apre la pagina Camere e lo slider della homepage; usa sorgenti WebP responsive ad alta qualità fino a 2400 px, ricavate dall'originale 3000×2000 px.
 - Dopo le esperienze in homepage, una fascia “Italyke nel mondo” mostra cinque orologi minimali senza quadrante, con tre lancette e l'ora locale reale di Viterbo, New York, Londra, Tokyo e Sydney.
 - Il footer mobile centra copyright, link legali e icone social; la favicon usa il logo Italyke bianco su fondo marrone.
+- La lancetta dei secondi degli orologi internazionali usa un'animazione continua e un perno centrale unico, ottimizzati anche per i browser mobili.
 - Il video della pagina gruppi è presentato in un riquadro rettangolare, senza cornice ad arco.
 - `assets/fonts/`: font locali in stile Casa Angelina.
 - `assets/img/logo.png`: logo usato nel menu e nel footer.
