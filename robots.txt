@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://matteo030386.github.io/bio-b-italyke/sitemap.xml
