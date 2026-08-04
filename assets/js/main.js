@@ -1,5 +1,72 @@
 document.documentElement.classList.add("js");
 
+const COOKIE_CONSENT_KEY = "italyke-cookie-consent";
+
+const getCookieConsent = () => {
+  try {
+    return window.localStorage.getItem(COOKIE_CONSENT_KEY);
+  } catch {
+    return null;
+  }
+};
+
+const setCookieConsent = (value) => {
+  try {
+    window.localStorage.setItem(COOKIE_CONSENT_KEY, value);
+  } catch {
+    // Il sito continua a funzionare anche se il browser blocca localStorage.
+  }
+};
+
+const loadOptionalContent = () => {
+  document.querySelectorAll("[data-cookie-src]").forEach((element) => {
+    if (!element.getAttribute("src")) element.setAttribute("src", element.dataset.cookieSrc);
+  });
+  document.querySelectorAll("[data-booking-consent]").forEach((element) => element.setAttribute("hidden", ""));
+};
+
+const cookieBanner = document.createElement("aside");
+cookieBanner.className = "cookie-banner";
+cookieBanner.setAttribute("aria-label", "Preferenze cookie");
+cookieBanner.setAttribute("role", "dialog");
+cookieBanner.innerHTML = `
+  <h2>La tua privacy, con chiarezza</h2>
+  <p>Italyke usa solo funzioni tecniche. Il modulo di prenotazione Amenitiz viene caricato soltanto con il tuo consenso e può usare cookie propri. <a href="cookie-policy.html">Leggi la cookie policy</a>.</p>
+  <div class="cookie-banner__actions">
+    <button class="button" type="button" data-cookie-reject>solo necessari</button>
+    <button class="button button--accept" type="button" data-cookie-accept>accetta Amenitiz</button>
+  </div>`;
+document.body.append(cookieBanner);
+
+const openCookieBanner = () => cookieBanner.removeAttribute("hidden");
+const closeCookieBanner = () => cookieBanner.setAttribute("hidden", "");
+
+cookieBanner.querySelector("[data-cookie-accept]")?.addEventListener("click", () => {
+  setCookieConsent("accepted");
+  loadOptionalContent();
+  closeCookieBanner();
+});
+
+cookieBanner.querySelector("[data-cookie-reject]")?.addEventListener("click", () => {
+  setCookieConsent("rejected");
+  closeCookieBanner();
+});
+
+document.addEventListener("click", (event) => {
+  const target = event.target.closest("[data-cookie-settings], [data-cookie-accept]");
+  if (!target) return;
+  if (target.matches("[data-cookie-settings]")) openCookieBanner();
+  if (target.matches("[data-cookie-accept]") && !target.closest(".cookie-banner")) {
+    setCookieConsent("accepted");
+    loadOptionalContent();
+    closeCookieBanner();
+  }
+});
+
+const initialCookieConsent = getCookieConsent();
+if (initialCookieConsent === "accepted") loadOptionalContent();
+if (initialCookieConsent) closeCookieBanner();
+
 const body = document.body;
 const header = document.querySelector("[data-site-header]");
 const menuToggle = document.querySelector("[data-menu-toggle]");

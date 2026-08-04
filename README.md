@@ -16,6 +16,9 @@ Sito statico per Bio&B Italyke, country house biosostenibile a Viterbo, sviluppa
 - `gruppi-eventi.html`: affitto dell'intera location per gruppi, ritiri, famiglie e piccoli eventi.
 - `territorio.html`: Tuscia, Viterbo, borghi, terme e itinerari.
 - `contatti.html`: recapiti e form che apre WhatsApp con messaggio precompilato.
+- `faq.html`: risposte strutturate su camere, colazione, gruppi, esperienze e prenotazione.
+- `privacy-policy.html`, `cookie-policy.html`: informative e gestione del consenso al booking esterno.
+- `sitemap.html`, `sitemap.xml`: mappa navigabile del sito e indice per i motori di ricerca.
 - `prenotazione.html`: pagina dedicata al booking engine Amenitiz in iframe.
 - `prenota.html`: copia mantenuta per compatibilita con eventuali link precedenti.
 - `.github/workflows/instagram-reminder.yml`: GitHub Action che crea il promemoria settimanale per aggiornare le anteprime Instagram statiche.
@@ -50,6 +53,9 @@ Sito statico per Bio&B Italyke, country house biosostenibile a Viterbo, sviluppa
 - Booking engine Amenitiz incorporato in `prenotazione.html`.
 - Fallback link per aprire Amenitiz in nuova scheda.
 - Form contatti che apre WhatsApp con dati del modulo gia compilati.
+- Font locali Cormorant Infant e Italiana, ispirati alla direzione tipografica di Poderaccio Bolsena.
+- Banner preferenze che carica il booking Amenitiz solo dopo il consenso.
+- FAQ con dati strutturati `FAQPage` e nuove pagine informative collegate nel footer.
 - Anteprima Instagram statica in homepage.
 - Promemoria GitHub Issues settimanale per aggiornare manualmente le anteprime Instagram senza API esterne.
 - Layout responsive mobile-first.
