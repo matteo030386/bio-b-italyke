@@ -1106,14 +1106,18 @@ select {
 
 .media-slide {
   position: absolute;
-  inset: 0;
+  inset: 0 0 150px;
   margin: 0;
   opacity: 0;
-  transition: opacity 1000ms ease;
+  clip-path: inset(0 0 0 100%);
+  transition: clip-path 1400ms cubic-bezier(0.76, 0, 0.24, 1), opacity 1ms linear 1400ms;
 }
 
 .media-slide.is-active {
   opacity: 1;
+  clip-path: inset(0 0 0 0);
+  z-index: 1;
+  transition: clip-path 1400ms cubic-bezier(0.76, 0, 0.24, 1), opacity 1ms linear;
 }
 
 .media-slide img {
@@ -1125,39 +1129,76 @@ select {
 }
 
 .media-slide::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  background: linear-gradient(180deg, rgba(25, 23, 21, 0.04), transparent 72%, rgba(25, 23, 21, 0.08));
-  pointer-events: none;
+  content: none;
 }
 
 .media-slide figcaption {
   position: absolute;
-  left: 7.75vw;
-  bottom: 64px;
+  top: 100%;
+  left: 0;
+  right: 0;
   z-index: 2;
-  max-width: 560px;
-  color: rgba(255, 255, 255, 0.94);
+  min-height: 150px;
+  display: grid;
+  grid-template-columns: minmax(220px, 0.65fr) minmax(300px, 1.35fr);
+  align-items: center;
+  gap: 42px;
+  padding: 28px max(7.75vw, 34px);
+  color: var(--earth);
   font-family: "Cormorant Infant", Georgia, serif;
-  font-size: 0.94rem;
-  padding: 22px 25px;
-  border: 1px solid rgba(255, 255, 255, 0.25);
-  border-radius: 8px;
-  background: rgba(25, 23, 21, 0.62);
-  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.16);
-  backdrop-filter: blur(9px);
+  font-size: 1rem;
+  line-height: 1.55;
+  background: var(--milk);
 }
 
 .media-slide figcaption strong {
   display: block;
-  margin-bottom: 10px;
-  color: var(--white);
+  margin: 0;
+  color: var(--ink);
   font-family: "Italiana", Georgia, serif;
   font-size: 2.8rem;
   font-weight: 400;
   line-height: 1;
+}
+
+.home-page .hero::after {
+  content: none;
+}
+
+.home-page .media-slider {
+  min-height: 800px;
+  background: var(--milk);
+  color: var(--ink);
+}
+
+.home-page .media-slide.is-active img {
+  animation: slowZoom 7600ms ease both;
+}
+
+.home-page .slider-controls {
+  bottom: 58px;
+}
+
+.home-page .slider-controls button {
+  color: var(--earth);
+}
+
+.home-page .slider-dots {
+  left: auto;
+  right: 132px;
+  bottom: 74px;
+}
+
+.home-page .slider-dots button {
+  background: rgba(110, 98, 89, 0.28);
+}
+
+.home-page .slider-dots button.is-active {
+  background: var(--earth);
+}
+
+.home-page .media-slide figcaption {
+  text-shadow: none;
 }
 
 .section-head {
@@ -2415,10 +2456,38 @@ textarea:focus {
   }
 
   .media-slide figcaption {
-    left: 24px;
-    right: 24px;
-    bottom: 70px;
+    top: 100%;
+    left: 0;
+    right: 0;
+    bottom: auto;
     max-width: none;
+  }
+
+  .home-page .media-slider {
+    min-height: 620px;
+  }
+
+  .home-page .media-slide {
+    inset: 0 0 190px;
+  }
+
+  .home-page .media-slide figcaption {
+    min-height: 190px;
+    grid-template-columns: 1fr;
+    align-content: center;
+    gap: 8px;
+    padding: 22px 24px;
+  }
+
+  .home-page .slider-controls {
+    right: 18px;
+    bottom: 76px;
+  }
+
+  .home-page .slider-dots {
+    left: 24px;
+    right: auto;
+    bottom: 92px;
   }
 
   .media-slide figcaption strong,
