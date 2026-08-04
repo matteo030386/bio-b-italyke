@@ -111,8 +111,8 @@
 .video-feature { display: grid; grid-template-columns: minmax(0, 1fr) minmax(300px, 440px); gap: 90px; align-items: center; }
 .video-feature__copy { max-width: 620px; }
 .video-feature__copy h2 { margin-bottom: 26px; }
-.portrait-video { position: relative; width: min(100%, 440px); margin-inline: auto; padding: 10px; border: 1px solid var(--line); border-radius: 220px 220px 24px 24px; background: var(--milk); box-shadow: 0 34px 90px rgba(48,44,40,.16); overflow: hidden; }
-.portrait-video video { display: block; width: 100%; aspect-ratio: 9 / 16; border-radius: 210px 210px 16px 16px; background: var(--ink); object-fit: cover; }
+.portrait-video { position: relative; width: min(100%, 440px); margin-inline: auto; padding: 10px; border: 1px solid var(--line); border-radius: 14px; background: var(--milk); box-shadow: 0 34px 90px rgba(48,44,40,.16); overflow: hidden; }
+.portrait-video video { display: block; width: 100%; aspect-ratio: 9 / 16; border-radius: 8px; background: var(--ink); object-fit: cover; }
 
 .massage-section { display: grid; gap: 62px; }
 .massage-intro { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: end; }
@@ -708,9 +708,8 @@ select {
   content: "";
   position: absolute;
   inset: 0;
-  background:
-    linear-gradient(180deg, rgba(25, 23, 21, 0.2), rgba(25, 23, 21, 0.28) 44%, rgba(25, 23, 21, 0.82)),
-    linear-gradient(90deg, rgba(25, 23, 21, 0.42), rgba(25, 23, 21, 0.08) 60%);
+  background: linear-gradient(180deg, rgba(25, 23, 21, 0.06), transparent 56%, rgba(25, 23, 21, 0.12));
+  pointer-events: none;
 }
 
 .hero__content {
@@ -724,6 +723,18 @@ select {
   align-items: end;
   gap: 40px;
 }
+
+.hero__content > div,
+.hero__lead {
+  padding: 24px 28px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 8px;
+  background: rgba(25, 23, 21, 0.58);
+  box-shadow: 0 18px 55px rgba(0, 0, 0, 0.14);
+  backdrop-filter: blur(9px);
+}
+
+.hero__lead { margin: 0; }
 
 .hero__title {
   max-width: 860px;
@@ -1110,6 +1121,7 @@ select {
   height: 100%;
   object-fit: cover;
   transform: translate3d(0, var(--parallax-y, 0px), 0) scale(1.08);
+  filter: saturate(1.04) contrast(1.02);
 }
 
 .media-slide::after {
@@ -1117,9 +1129,7 @@ select {
   position: absolute;
   inset: 0;
   z-index: 1;
-  background:
-    linear-gradient(180deg, rgba(25, 23, 21, 0.12), rgba(25, 23, 21, 0.24) 44%, rgba(25, 23, 21, 0.82)),
-    linear-gradient(90deg, rgba(25, 23, 21, 0.42), rgba(25, 23, 21, 0.05) 62%);
+  background: linear-gradient(180deg, rgba(25, 23, 21, 0.04), transparent 72%, rgba(25, 23, 21, 0.08));
   pointer-events: none;
 }
 
@@ -1132,6 +1142,12 @@ select {
   color: rgba(255, 255, 255, 0.94);
   font-family: "Cormorant Infant", Georgia, serif;
   font-size: 0.94rem;
+  padding: 22px 25px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 8px;
+  background: rgba(25, 23, 21, 0.62);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.16);
+  backdrop-filter: blur(9px);
 }
 
 .media-slide figcaption strong {
@@ -1612,15 +1628,21 @@ select {
   content: "";
   position: absolute;
   inset: 0;
-  background:
-    linear-gradient(180deg, rgba(25, 23, 21, 0.2), rgba(25, 23, 21, 0.28) 44%, rgba(25, 23, 21, 0.82)),
-    linear-gradient(90deg, rgba(25, 23, 21, 0.48), rgba(25, 23, 21, 0.08) 64%);
+  background: linear-gradient(180deg, rgba(25, 23, 21, 0.04), transparent 70%, rgba(25, 23, 21, 0.1));
+  pointer-events: none;
 }
 
 .page-hero__content {
   position: relative;
   z-index: 1;
-  padding: calc(var(--header) + 100px) 0 72px;
+  width: min(calc(100% - 40px), 920px);
+  margin-bottom: 54px;
+  padding: 32px 36px;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 8px;
+  background: rgba(25, 23, 21, 0.6);
+  box-shadow: 0 22px 65px rgba(0, 0, 0, 0.16);
+  backdrop-filter: blur(9px);
 }
 
 .page-hero h1 {
@@ -1642,6 +1664,7 @@ select {
 
 .page-hero__image {
   transform: translate3d(0, var(--parallax-y, 0px), 0) scale(1.08);
+  filter: saturate(1.04) contrast(1.02);
 }
 
 .split-list {
@@ -2287,6 +2310,11 @@ textarea:focus {
     padding-bottom: 112px;
   }
 
+  .hero__content > div,
+  .hero__lead {
+    padding: 18px 20px;
+  }
+
   .hero__lead {
     max-width: 100%;
     font-size: 1rem;
@@ -2467,7 +2495,8 @@ textarea:focus {
   }
 
   .page-hero__content {
-    padding-bottom: 52px;
+    margin-bottom: 30px;
+    padding: 24px;
   }
 
   .room-card,

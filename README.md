@@ -27,6 +27,8 @@ Sito statico per Bio&B Italyke, country house biosostenibile a Viterbo, sviluppa
 
 - `assets/css/styles.css`: stile globale, layout responsive, animazioni, overlay e gestione UI.
 - `assets/js/main.js`: menu, slider, reveal allo scroll, parallax, form WhatsApp.
+- Slider e banner fotografici: immagini luminose e nitide, con il contrasto concentrato in pannelli locali dietro ai testi; le CTA finali mantengono invece lo sfondo scuro.
+- Il video della pagina gruppi è presentato in un riquadro rettangolare, senza cornice ad arco.
 - `assets/fonts/`: font locali in stile Casa Angelina.
 - `assets/img/logo.png`: logo usato nel menu e nel footer.
 - `assets/img/sito-pubblicato/Immagini def/`: immagini selezionate usate nelle pagine.
