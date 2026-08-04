@@ -67,6 +67,28 @@ const initialCookieConsent = getCookieConsent();
 if (initialCookieConsent === "accepted") loadOptionalContent();
 if (initialCookieConsent) closeCookieBanner();
 
+document.querySelectorAll("[data-video-open]").forEach((button) => {
+  button.addEventListener("click", () => {
+    const dialog = document.getElementById(button.dataset.videoOpen);
+    if (!(dialog instanceof HTMLDialogElement)) return;
+    dialog.showModal();
+    dialog.querySelector("video")?.play().catch(() => {});
+  });
+});
+
+document.querySelectorAll(".video-modal").forEach((dialog) => {
+  const closeVideo = () => {
+    dialog.querySelector("video")?.pause();
+    dialog.close();
+  };
+
+  dialog.querySelector("[data-video-close]")?.addEventListener("click", closeVideo);
+  dialog.addEventListener("click", (event) => {
+    if (event.target === dialog) closeVideo();
+  });
+  dialog.addEventListener("close", () => dialog.querySelector("video")?.pause());
+});
+
 const body = document.body;
 const header = document.querySelector("[data-site-header]");
 const menuToggle = document.querySelector("[data-menu-toggle]");

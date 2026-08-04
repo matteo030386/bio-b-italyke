@@ -56,6 +56,8 @@ Sito statico per Bio&B Italyke, country house biosostenibile a Viterbo, sviluppa
 - Font locali Cormorant Infant e Italiana, ispirati alla direzione tipografica di Poderaccio Bolsena.
 - Banner preferenze che carica il booking Amenitiz solo dopo il consenso.
 - FAQ con dati strutturati `FAQPage` e nuove pagine informative collegate nel footer.
+- Video verticale per gruppi e video massaggi in H.264 con `faststart`, poster e caricamento su richiesta.
+- Sezione massaggi in homepage con otto trattamenti disponibili, senza riferimenti al fornitore esterno.
 - Anteprima Instagram statica in homepage.
 - Promemoria GitHub Issues settimanale per aggiornare manualmente le anteprime Instagram senza API esterne.
 - Layout responsive mobile-first.
