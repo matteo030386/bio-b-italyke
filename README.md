@@ -35,7 +35,7 @@ Sito statico per Bio&B Italyke, country house biosostenibile a Viterbo, sviluppa
 - La lancetta dei secondi degli orologi internazionali usa un'animazione continua e un perno centrale unico, ottimizzati anche per i browser mobili.
 - Il video di apertura usa la versione stabilizzata con Topaz Video AI, accelerata a 2× e ottimizzata per il web in H.264 BT.709, 816×572 a 30 fps, senza audio e con poster dedicato.
 - La hero è full screen e usa `object-fit: cover`, senza bande laterali o sfondo sfocato.
-- Il color grading usa la LUT open source MIT `Sony_A7III_HLG3_BT2020_To_Rec709_Filmic` del progetto `cgardev/cameraluts`, con correzione finale moderata di saturazione e contrasto.
+- Il color grading usa la LUT open source MIT `Sony_A7III_HLG3_BT2020_To_Rec709_Filmic` del progetto `cgardev/cameraluts`, con alte luci compresse, ombre sollevate e saturazione moderata.
 - Il video della pagina gruppi è presentato in un riquadro rettangolare, senza cornice ad arco.
 - `assets/fonts/`: font locali in stile Casa Angelina.
 - `assets/img/logo.png`: logo usato nel menu e nel footer.
@@ -133,9 +133,9 @@ Dopo la pubblicazione, chiudere la issue del promemoria.
 ## Ultimo stato pubblicato
 
 - Ultimo intervento pubblicato: nuovo video Topaz stabilizzato e ottimizzato per la hero della homepage.
-- Cache busting video homepage: `v=20260805-cinematic-2x`.
+- Cache busting video homepage: `v=20260805-cinematic-balanced`.
 - Immagini: base WebP ridotte a circa 4.7 MB totali e varianti responsive `720w`/`1100w`/`1400w` collegate agli HTML.
-- Video homepage: versione Topaz accelerata a 2× e ridotta da circa 450 MB a circa 10,7 MB; durata 59,4 secondi, H.264 con `faststart`, 30 fps, spazio colore `bt709` e LUT filmica open source; poster dedicato da circa 111 KB.
+- Video homepage: versione Topaz accelerata a 2× e ridotta da circa 450 MB a circa 9,5 MB; durata 59,4 secondi, H.264 con `faststart`, 30 fps, spazio colore `bt709` e LUT filmica open source con gamma dinamica riequilibrata.
 - Mobile: le sezioni con tre immagini/card sono verticali, senza scorrimento laterale.
 - Booking Amenitiz: header scuro dedicato con controlli bianchi.
 
