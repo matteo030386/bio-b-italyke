@@ -10,7 +10,7 @@ Sito statico per Bio&B Italyke, country house biosostenibile a Viterbo, sviluppa
 
 ## Struttura pagine
 
-- `index.html`: homepage con video hero, sezioni principali, CTA prenotazione e anteprima Instagram.
+- `index.html`: homepage con video hero, sezioni principali, CTA prenotazione e racconto visuale social.
 - `camere.html`: camere, servizi, slider immagini e colazione bio.
 - `esperienze.html`: esperienze, vasca, sapori locali, benessere e CTA finale.
 - `gruppi-eventi.html`: affitto dell'intera location per gruppi, ritiri, famiglie e piccoli eventi.
@@ -21,7 +21,6 @@ Sito statico per Bio&B Italyke, country house biosostenibile a Viterbo, sviluppa
 - `sitemap.html`, `sitemap.xml`: mappa navigabile del sito e indice per i motori di ricerca.
 - `prenotazione.html`: pagina dedicata al booking engine Amenitiz in iframe.
 - `prenota.html`: copia mantenuta per compatibilita con eventuali link precedenti.
-- `.github/workflows/instagram-reminder.yml`: GitHub Action che crea il promemoria settimanale per aggiornare le anteprime Instagram statiche.
 
 ## Asset principali
 
@@ -42,7 +41,7 @@ Sito statico per Bio&B Italyke, country house biosostenibile a Viterbo, sviluppa
 - `assets/img/sito-pubblicato/Immagini def/`: immagini selezionate usate nelle pagine.
 - `assets/img/optimized/`: versioni WebP leggere e responsive delle immagini effettivamente caricate dal sito (`720w`, `1100w`, `1400w`).
 - `assets/img/seo/`: immagini Open Graph 1200x630 per anteprime social e SEO.
-- `assets/img/instagram/`: anteprime statiche degli ultimi post Instagram.
+- `assets/img/generated/`: visuali editoriali generate a partire dalle fotografie reali di Italyke e della Tuscia.
 - `assets/video/`: sorgenti video hero, versioni web leggere e poster homepage.
 
 ## Funzionalita implementate
@@ -68,8 +67,7 @@ Sito statico per Bio&B Italyke, country house biosostenibile a Viterbo, sviluppa
 - FAQ con dati strutturati `FAQPage` e nuove pagine informative collegate nel footer.
 - Video verticale per gruppi e video massaggi in H.264 con `faststart`, poster e caricamento su richiesta.
 - Sezione massaggi in homepage con otto trattamenti disponibili, senza riferimenti al fornitore esterno.
-- Anteprima Instagram statica in homepage.
-- Promemoria GitHub Issues settimanale per aggiornare manualmente le anteprime Instagram senza API esterne.
+- Sezione social editoriale in homepage con invito a fotografare il soggiorno e taggare `@bbitalyke`, senza widget o script esterni.
 - Layout responsive mobile-first.
 
 ## Pubblicazione
@@ -96,34 +94,13 @@ git push
 
 GitHub Pages ricostruira automaticamente il sito dopo il push.
 
-## Manutenzione Instagram
-
-Le anteprime Instagram in homepage sono statiche per mantenere il sito leggero e non caricare widget o script esterni.
-
-La GitHub Action `Promemoria Instagram` gira ogni lunedi alle `08:00 UTC` e puo essere avviata anche manualmente da GitHub Actions. Se non esiste una issue aperta, crea `Aggiornare anteprime Instagram homepage`; se la issue e gia aperta, aggiunge un commento promemoria invece di duplicarla.
-
-Routine consigliata quando arriva il promemoria:
-
-```bash
-# aggiornare immagini e riferimenti
-node --check assets/js/main.js
-git diff --check
-git status
-git add -A
-git commit -m "Aggiorna anteprime Instagram"
-git push
-```
-
-Dopo la pubblicazione, chiudere la issue del promemoria.
-
 ## Note operative
 
 - Non eliminare `prenotazione.html`: e la pagina usata dai pulsanti "prenota online".
 - `prenota.html` e mantenuta come alias/copia di sicurezza.
 - `prenota.html` ha canonical verso `prenotazione.html` ed e impostata `noindex` per evitare duplicati SEO.
 - Aggiornare sempre questo `README.md` quando cambia struttura, asset, UX, SEO, pubblicazione o una regola operativa del progetto.
-- Le anteprime Instagram sono aggiornate manualmente; non usare widget Instagram in homepage se appesantiscono il caricamento.
-- Anteprime Instagram aggiornate il 5 agosto 2026 con gli ultimi sei contenuti pubblici di `@bbitalyke`, dal 16 aprile al 20 luglio 2026.
+- La sezione social usa un visual editoriale stabile e leggero; non aggiungere widget Instagram se appesantiscono il caricamento.
 - Dopo modifiche a CSS, JavaScript, video o immagini hero, aggiornare la query anti-cache nei riferimenti HTML, per esempio `?v=YYYYMMDD-descrizione`.
 - Il video hero della homepage usa due `<source>` native in `index.html`; mantenere `movflags +faststart`, profilo H.264 compatibile e tag colore `bt709` nelle versioni web per non peggiorare l'avvio su mobile e iOS.
 - Canonical, robots e sitemap sono allineati all'URL GitHub Pages. Se viene collegato un dominio custom, aggiornare URL assoluti in HTML, `robots.txt` e `sitemap.xml`.
@@ -133,7 +110,7 @@ Dopo la pubblicazione, chiudere la issue del promemoria.
 
 ## Ultimo stato pubblicato
 
-- Ultimo intervento pubblicato: nuovo video Topaz stabilizzato e ottimizzato per la hero della homepage.
+- Ultimo intervento pubblicato: nuova sezione social editoriale con visuale del giardino, smartphone e ricordi della Tuscia.
 - Cache busting video homepage: `v=20260805-cinematic-balanced`.
 - Immagini: base WebP ridotte a circa 4.7 MB totali e varianti responsive `720w`/`1100w`/`1400w` collegate agli HTML.
 - Video homepage: versione Topaz accelerata a 2× e ridotta da circa 450 MB a circa 9,5 MB; durata 59,4 secondi, H.264 con `faststart`, 30 fps, spazio colore `bt709` e LUT filmica open source con gamma dinamica riequilibrata.

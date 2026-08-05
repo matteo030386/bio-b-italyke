@@ -152,7 +152,7 @@ if ("IntersectionObserver" in window) {
 
 const photoRevealElements = Array.from(
   document.querySelectorAll(
-    ".media-slider, .editorial__media, .room-showcase, .room-suite__media, .experience-card, .gallery-band img, .cta, .instagram-post"
+    ".media-slider, .editorial__media, .room-showcase, .room-suite__media, .experience-card, .gallery-band img, .cta, .social-moment__visual"
   )
 );
 
