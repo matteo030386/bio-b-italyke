@@ -113,9 +113,9 @@ GitHub Pages ricostruira automaticamente il sito dopo il push.
 ## Ultimo stato pubblicato
 
 - Ultimo intervento pubblicato: nuova sezione social editoriale con visuale del giardino, smartphone e ricordi della Tuscia.
-- Cache busting montaggio mobile homepage: `v=20260805-mobile-topaz-v4`; il video desktop mantiene `v=20260805-cinematic-balanced`.
+- Cache busting montaggio mobile homepage: `v=20260805-mobile-topaz-v5`; il video desktop mantiene `v=20260805-cinematic-balanced`.
 - Immagini: base WebP ridotte a circa 4.7 MB totali e varianti responsive `720w`/`1100w`/`1400w` collegate agli HTML.
-- Video homepage: su desktop resta la versione Topaz esistente; su smartphone viene caricato il montaggio verticale dedicato di circa 40 secondi, stabilizzato con Topaz, senza la clip del pergolato, riprodotto a velocità naturale e con dissolvenze incrociate da 0,7 secondi, in H.264 BT.709 con `faststart`.
+- Video homepage: su desktop resta la versione Topaz esistente; su smartphone viene caricato il montaggio verticale dedicato di circa 40 secondi, stabilizzato con Topaz, senza la clip del pergolato, riprodotto a velocità naturale, con dissolvenze incrociate da 0,7 secondi e color grading più desaturato e leggermente sottoesposto, in H.264 BT.709 con `faststart`.
 - Mobile: le sezioni con tre immagini/card sono verticali, senza scorrimento laterale.
 - Booking Amenitiz: header scuro dedicato con controlli bianchi.
 
