@@ -249,7 +249,7 @@
 
         const messageItems = selected.map((item) => `• ${item.name}${item.price ? ` (${item.price})` : ""}: ${item.quantity}`);
         const message = ["*Ordine colazione · Bio&B Italyke*", "", `Ospite: ${name}`, `Camera: ${room}`, `Orario: ${time}`, "", "*Selezione*", ...messageItems, ...(notes ? ["", `*Note:* ${notes}`] : [])].join("\n");
-        pendingWhatsAppUrl = `https://api.whatsapp.com/send?phone=393283881366&text=${encodeURIComponent(message)}`;
+        pendingWhatsAppUrl = `https://api.whatsapp.com/send?phone=393923048053&text=${encodeURIComponent(message)}`;
         review.showModal();
       });
 
