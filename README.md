@@ -5,7 +5,7 @@ Sito statico per Bio&B Italyke, country house biosostenibile a Viterbo, sviluppa
 ## Link
 
 - Repository GitHub: https://github.com/matteo030386/bio-b-italyke
-- Sito pubblicato con GitHub Pages: https://matteo030386.github.io/bio-b-italyke/
+- Sito pubblicato con GitHub Pages: https://www.bb-italyke.com/
 - Booking engine Amenitiz: https://bio-b-italyke.amenitiz.io/it/booking/room#DatesGuests-BE
 
 ## Struttura pagine
@@ -82,6 +82,8 @@ Il sito e pubblicato tramite GitHub Pages da:
 
 - branch: `main`
 - path: `/`
+- dominio principale: `https://www.bb-italyke.com/`
+- dominio registrato e DNS gestiti su Wix; `www` punta a GitHub Pages e il dominio apex reindirizza a `www`.
 
 Per pubblicare modifiche future:
 
@@ -103,7 +105,7 @@ GitHub Pages ricostruira automaticamente il sito dopo il push.
 - La sezione social usa un visual editoriale stabile e leggero; non aggiungere widget Instagram se appesantiscono il caricamento.
 - Dopo modifiche a CSS, JavaScript, video o immagini hero, aggiornare la query anti-cache nei riferimenti HTML, per esempio `?v=YYYYMMDD-descrizione`.
 - Il video hero della homepage usa due `<source>` native in `index.html`; mantenere `movflags +faststart`, profilo H.264 compatibile e tag colore `bt709` nelle versioni web per non peggiorare l'avvio su mobile e iOS.
-- Canonical, robots e sitemap sono allineati all'URL GitHub Pages. Se viene collegato un dominio custom, aggiornare URL assoluti in HTML, `robots.txt` e `sitemap.xml`.
+- Canonical, robots, sitemap e dati strutturati sono allineati al dominio principale `https://www.bb-italyke.com/`.
 - Le immagini del vecchio sito non selezionate sono escluse dal repository tramite `.gitignore`.
 - I video originali `assets/video/italyke-sponsor-hero.mp4` e `assets/video/italyke-sponsor-mobile.mp4` restano come sorgenti; il sito carica le versioni web `*-web.mp4`.
 - Per cambiare l'URL Amenitiz, aggiornare iframe e link fallback in `prenotazione.html` e, se necessario, anche in `prenota.html`.
