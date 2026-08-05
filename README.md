@@ -104,7 +104,7 @@ GitHub Pages ricostruira automaticamente il sito dopo il push.
 - Aggiornare sempre questo `README.md` quando cambia struttura, asset, UX, SEO, pubblicazione o una regola operativa del progetto.
 - La sezione social usa un visual editoriale stabile e leggero; non aggiungere widget Instagram se appesantiscono il caricamento.
 - Dopo modifiche a CSS, JavaScript, video o immagini hero, aggiornare la query anti-cache nei riferimenti HTML, per esempio `?v=YYYYMMDD-descrizione`.
-- Il video hero della homepage usa due `<source>` native in `index.html`; mantenere `movflags +faststart`, profilo H.264 compatibile e tag colore `bt709` nelle versioni web per non peggiorare l'avvio su mobile e iOS.
+- Il video hero della homepage usa una sorgente mobile verticale e una sorgente desktop in `index.html`; mantenere `movflags +faststart`, profilo H.264 compatibile e tag colore `bt709` nelle versioni web per non peggiorare l'avvio su mobile e iOS.
 - Canonical, robots, sitemap e dati strutturati sono allineati al dominio principale `https://www.bb-italyke.com/`.
 - Le immagini del vecchio sito non selezionate sono escluse dal repository tramite `.gitignore`.
 - I video originali `assets/video/italyke-sponsor-hero.mp4` e `assets/video/italyke-sponsor-mobile.mp4` restano come sorgenti; il sito carica le versioni web `*-web.mp4`.
@@ -113,9 +113,9 @@ GitHub Pages ricostruira automaticamente il sito dopo il push.
 ## Ultimo stato pubblicato
 
 - Ultimo intervento pubblicato: nuova sezione social editoriale con visuale del giardino, smartphone e ricordi della Tuscia.
-- Cache busting video homepage: `v=20260805-cinematic-balanced`.
+- Cache busting montaggio mobile homepage: `v=20260805-mobile-topaz-v1`; il video desktop mantiene `v=20260805-cinematic-balanced`.
 - Immagini: base WebP ridotte a circa 4.7 MB totali e varianti responsive `720w`/`1100w`/`1400w` collegate agli HTML.
-- Video homepage: versione Topaz accelerata a 2× e ridotta da circa 450 MB a circa 9,5 MB; durata 59,4 secondi, H.264 con `faststart`, 30 fps, spazio colore `bt709` e LUT filmica open source con gamma dinamica riequilibrata.
+- Video homepage: su desktop resta la versione Topaz esistente; su smartphone viene caricato il montaggio verticale dedicato di 48 secondi, stabilizzato con Topaz, riprodotto a velocità naturale e convertito in H.264 BT.709 con `faststart`.
 - Mobile: le sezioni con tre immagini/card sono verticali, senza scorrimento laterale.
 - Booking Amenitiz: header scuro dedicato con controlli bianchi.
 

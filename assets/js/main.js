@@ -96,7 +96,8 @@ const menu = document.querySelector("[data-site-menu]");
 const menuLinks = document.querySelectorAll("[data-site-menu] a");
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 const isSmallViewport = window.matchMedia("(max-width: 760px)");
-const HERO_VIDEO_PLAYBACK_RATE = 0.72;
+const HERO_VIDEO_DESKTOP_PLAYBACK_RATE = 0.72;
+const getHeroVideoPlaybackRate = () => (isSmallViewport.matches ? 1 : HERO_VIDEO_DESKTOP_PLAYBACK_RATE);
 
 const setHeaderState = () => {
   if (!header) return;
@@ -247,6 +248,12 @@ document.querySelectorAll("[data-slider]").forEach(initSlider);
 
 const heroVideos = Array.from(document.querySelectorAll("[data-hero-video]"));
 
+if (isSmallViewport.matches) {
+  heroVideos.forEach((video) => {
+    if (video.dataset.mobilePoster) video.poster = video.dataset.mobilePoster;
+  });
+}
+
 const loadHeroVideos = () => {
   if (prefersReducedMotion.matches) {
     heroVideos.forEach((video) => video.classList.add("is-loaded"));
@@ -264,8 +271,9 @@ const loadHeroVideos = () => {
       video.autoplay = true;
       video.playsInline = true;
       video.preload = isSmallViewport.matches ? "auto" : "metadata";
-      video.defaultPlaybackRate = HERO_VIDEO_PLAYBACK_RATE;
-      video.playbackRate = HERO_VIDEO_PLAYBACK_RATE;
+      const playbackRate = getHeroVideoPlaybackRate();
+      video.defaultPlaybackRate = playbackRate;
+      video.playbackRate = playbackRate;
     };
 
     const playVideo = () => {
@@ -333,7 +341,7 @@ if (heroVideos.length) {
     if (document.visibilityState !== "visible") return;
     heroVideos.forEach((video) => {
       if (video.dataset.loaded === "true" && video.paused) {
-        video.playbackRate = HERO_VIDEO_PLAYBACK_RATE;
+        video.playbackRate = getHeroVideoPlaybackRate();
         video.play().catch(() => {});
       }
     });
@@ -342,7 +350,7 @@ if (heroVideos.length) {
   const resumeHeroVideos = () => {
     heroVideos.forEach((video) => {
       if (video.paused) {
-        video.playbackRate = HERO_VIDEO_PLAYBACK_RATE;
+        video.playbackRate = getHeroVideoPlaybackRate();
         video.play().catch(() => {});
       }
     });
