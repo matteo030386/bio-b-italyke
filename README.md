@@ -33,7 +33,7 @@ Sito statico per Bio&B Italyke, country house biosostenibile a Viterbo, sviluppa
 - Dopo le esperienze in homepage, una fascia “Italyke nel mondo” mostra cinque orologi minimali senza quadrante, con tre lancette e l'ora locale reale di Viterbo, New York, Londra, Tokyo e Sydney.
 - Il footer mobile centra copyright, link legali e icone social; la favicon usa il logo Italyke bianco su fondo marrone.
 - La lancetta dei secondi degli orologi internazionali usa un'animazione continua e un perno centrale unico, ottimizzati anche per i browser mobili.
-- Il video di apertura usa la nuova ripresa stabilizzata in due passaggi e ottimizzata per il web in H.264, 1080×1694 a 60 fps, con poster dedicato.
+- Il video di apertura usa la versione stabilizzata con Topaz Video AI, ottimizzata per il web in H.264 BT.709, 816×572 a 30 fps, senza audio e con poster dedicato.
 - La hero mostra l'intero fotogramma verticale senza zoom o ritagli; lo spazio laterale è riempito da una versione morbida e sfocata del poster.
 - Il video della pagina gruppi è presentato in un riquadro rettangolare, senza cornice ad arco.
 - `assets/fonts/`: font locali in stile Casa Angelina.
@@ -131,10 +131,10 @@ Dopo la pubblicazione, chiudere la issue del promemoria.
 
 ## Ultimo stato pubblicato
 
-- Ultimo intervento pubblicato: fix compatibilita video mobile/iOS, pulsante telefono mobile compatto, CTA prenotazione desktop piu visibile e tipografia piu compatta.
-- Cache busting attivo: `v=20260426-mobile-video-compat`.
+- Ultimo intervento pubblicato: nuovo video Topaz stabilizzato e ottimizzato per la hero della homepage.
+- Cache busting video homepage: `v=20260805-topaz-web`.
 - Immagini: base WebP ridotte a circa 4.7 MB totali e varianti responsive `720w`/`1100w`/`1400w` collegate agli HTML.
-- Video homepage: poster ridotto a circa 122 KB, video desktop a circa 3.9 MB e video mobile a circa 2.9 MB, entrambi con `faststart`, profilo Main e spazio colore `bt709`.
+- Video homepage: versione Topaz ridotta da circa 450 MB a circa 18,8 MB, H.264 con `faststart`, 30 fps e spazio colore `bt709`; poster dedicato da circa 107 KB.
 - Mobile: le sezioni con tre immagini/card sono verticali, senza scorrimento laterale.
 - Booking Amenitiz: header scuro dedicato con controlli bianchi.
 
