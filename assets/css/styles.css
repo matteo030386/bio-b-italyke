@@ -1688,7 +1688,6 @@ select {
 
 .social-moment__shell:hover .social-moment__visual img { transform: scale(1.025); }
 
-.social-moment__tag,
 .social-moment__place {
   position: absolute;
   z-index: 2;
@@ -1699,24 +1698,28 @@ select {
 }
 
 .social-moment__tag {
+  position: absolute;
   right: 28px;
   bottom: 28px;
+  z-index: 2;
   display: grid;
-  gap: 2px;
-  padding: 14px 18px;
-  border-radius: 8px;
+  gap: 0;
+  color: var(--white);
+  text-align: right;
+  text-shadow: 0 3px 22px rgba(0, 0, 0, 0.85);
 }
 
 .social-moment__tag span {
-  font-size: 0.68rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 1.05rem;
+  font-style: italic;
+  line-height: 1.1;
 }
 
 .social-moment__tag strong {
-  font-family: "Italiana", Georgia, serif;
-  font-size: 1.35rem;
+  font-size: 1.65rem;
+  font-style: italic;
   font-weight: 400;
+  line-height: 1.1;
 }
 
 .social-moment__place {
@@ -2759,6 +2762,7 @@ textarea:focus {
     right: 16px;
     bottom: 16px;
     left: 16px;
+    text-align: right;
   }
 
   .social-moment__place {
