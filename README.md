@@ -13,7 +13,7 @@ Sito statico per Bio&B Italyke, country house biosostenibile a Viterbo, sviluppa
 - `index.html`: homepage con video hero, sezioni principali, CTA prenotazione e racconto visuale social.
 - `camere.html`: camere, servizi, slider immagini e colazione bio.
 - `esperienze.html`: esperienze, vasca, sapori locali, benessere e CTA finale.
-- `colazione.html`: app ospiti per comporre e inviare l'ordine della colazione via WhatsApp.
+- `colazione.html`: app ospiti per comporre la colazione, controllare la distinta e inviare l'ordine via WhatsApp.
 - `gruppi-eventi.html`: affitto dell'intera location per gruppi, ritiri, famiglie e piccoli eventi.
 - `territorio.html`: Tuscia, Viterbo, borghi, terme e itinerari.
 - `contatti.html`: recapiti e form che apre WhatsApp con messaggio precompilato.
