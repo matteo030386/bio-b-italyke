@@ -485,6 +485,15 @@ const loadHeroVideos = () => {
 };
 
 if (heroVideos.length) {
+  const resumeHeroVideo = (video) => {
+    if (prefersReducedMotion.matches || document.visibilityState !== "visible") return;
+    video.muted = true;
+    video.defaultMuted = true;
+    video.playsInline = true;
+    video.playbackRate = getHeroVideoPlaybackRate();
+    if (video.paused) video.play().catch(() => {});
+  };
+
   const scheduleHeroVideoLoad = () => {
     window.setTimeout(loadHeroVideos, isSmallViewport.matches ? 120 : 260);
   };
@@ -506,16 +515,24 @@ if (heroVideos.length) {
   });
 
   const resumeHeroVideos = () => {
-    heroVideos.forEach((video) => {
-      if (video.paused) {
-        video.playbackRate = getHeroVideoPlaybackRate();
-        video.play().catch(() => {});
-      }
-    });
+    heroVideos.forEach(resumeHeroVideo);
   };
+
+  if ("IntersectionObserver" in window) {
+    const heroVideoObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) resumeHeroVideo(entry.target);
+        });
+      },
+      { threshold: 0.05, rootMargin: "80px 0px" }
+    );
+    heroVideos.forEach((video) => heroVideoObserver.observe(video));
+  }
 
   window.addEventListener("pointerdown", resumeHeroVideos, { once: true, passive: true });
   window.addEventListener("touchstart", resumeHeroVideos, { once: true, passive: true });
+  window.addEventListener("pageshow", resumeHeroVideos, { passive: true });
 }
 
 document
