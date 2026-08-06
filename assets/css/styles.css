@@ -2637,6 +2637,18 @@ html[lang="ja"] .eyebrow {
     line-height: 1;
   }
 
+  html[lang="en"] .site-header .header-right .header-link[href^="tel:"]::before {
+    content: "call";
+  }
+
+  html[lang="zh-Hans"] .site-header .header-right .header-link[href^="tel:"]::before {
+    content: "致电";
+  }
+
+  html[lang="ja"] .site-header .header-right .header-link[href^="tel:"]::before {
+    content: "電話";
+  }
+
   .site-header.is-solid .header-right .header-link[href^="tel:"] {
     border: 1px solid rgba(110, 98, 89, 0.2);
     background: rgba(255, 255, 255, 0.96);
