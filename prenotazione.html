@@ -200,50 +200,8 @@
             <p>Scegli le date del tuo soggiorno. Disponibilità, tariffe e conferma saranno gestite in tempo reale da Amenitiz.</p>
           </div>
 
-          <form class="booking-search" data-booking-search>
-            <div class="booking-search__intro">
-              <p class="eyebrow">Il tuo soggiorno</p>
-              <h2>Quando vuoi venire?</h2>
-            </div>
-            <div class="booking-search__fields">
-              <label class="booking-search__field">
-                <span>Arrivo</span>
-                <input type="date" name="checkin" required data-booking-checkin>
-              </label>
-              <label class="booking-search__field">
-                <span>Partenza</span>
-                <input type="date" name="checkout" required data-booking-checkout>
-              </label>
-              <label class="booking-search__field">
-                <span>Ospiti</span>
-                <select name="guests" data-booking-guests>
-                  <option value="1">1 ospite</option>
-                  <option value="2" selected>2 ospiti</option>
-                  <option value="3">3 ospiti</option>
-                  <option value="4">4 ospiti</option>
-                  <option value="5">5 ospiti</option>
-                  <option value="6">6 ospiti</option>
-                  <option value="7">7 ospiti</option>
-                  <option value="8">8 ospiti</option>
-                </select>
-              </label>
-              <button class="booking-search__submit" type="submit">
-                <span>Verifica disponibilità</span>
-                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M14 7l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
-              </button>
-            </div>
-            <p class="booking-search__note">Proseguendo verrà caricato il motore sicuro Amenitiz. Nessun costo viene applicato in questa fase.</p>
-            <p class="booking-search__error" data-booking-error hidden></p>
-          </form>
-
-          <div class="booking-selection" data-booking-selection hidden>
-            <div><span>Soggiorno scelto</span><strong data-booking-dates></strong></div>
-            <div><span>Ospiti</span><strong data-booking-guests-summary></strong></div>
-            <button type="button" data-booking-edit>modifica ricerca</button>
-          </div>
-
           <!-- Booking engine Amenitiz incorporato nella pagina prenotazione. -->
-          <div class="booking-engine__frame" data-booking-frame hidden>
+          <div class="booking-engine__frame">
             <div class="booking-consent" data-booking-consent><div><h2>Carica la prenotazione online</h2><p>Il modulo è fornito da Amenitiz e può utilizzare cookie propri. Puoi autorizzarlo qui oppure aprirlo direttamente in una nuova scheda.</p><button class="button" type="button" data-cookie-accept>carica Amenitiz</button></div></div>
             <iframe data-cookie-src="https://bio-b-italyke.amenitiz.io/it/booking/room#DatesGuests-BE" title="Booking engine Amenitiz per Bio&amp;B Italyke" loading="lazy"></iframe>
           </div>

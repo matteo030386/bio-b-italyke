@@ -71,48 +71,8 @@
 <h1 id="booking-title">宿泊を予約する</h1>
 <p>滞在日を選択してください。空室状況、料金、確認は Amenitiz によってリアルタイムで管理されます。</p>
 </div>
-<form class="booking-search" data-booking-search="">
-<div class="booking-search__intro">
-<p class="eyebrow">あなたの滞在</p>
-<h2>いつ来たいですか？</h2>
-</div>
-<div class="booking-search__fields">
-<label class="booking-search__field">
-<span>到着しました</span>
-<input data-booking-checkin="" name="checkin" required="" type="date"/>
-</label>
-<label class="booking-search__field">
-<span>出発</span>
-<input data-booking-checkout="" name="checkout" required="" type="date"/>
-</label>
-<label class="booking-search__field">
-<span>ゲスト</span>
-<select data-booking-guests="" name="guests">
-<option value="1">ゲスト1名</option>
-<option selected="" value="2">ゲスト2名</option>
-<option value="3">ゲスト3名</option>
-<option value="4">ゲスト4名</option>
-<option value="5">ゲスト5名</option>
-<option value="6">ゲスト6名</option>
-<option value="7">ゲスト7名</option>
-<option value="8">ゲスト8名</option>
-</select>
-</label>
-<button class="booking-search__submit" type="submit">
-<span>空き状況を確認する</span>
-<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14M14 7l5 5-5 5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></svg>
-</button>
-</div>
-<p class="booking-search__note">継続して Amenitiz セーフエンジンがロードされます。この段階では費用はかかりません。</p>
-<p class="booking-search__error" data-booking-error="" hidden=""></p>
-</form>
-<div class="booking-selection" data-booking-selection="" hidden="">
-<div><span>選択された滞在</span><strong data-booking-dates=""></strong></div>
-<div><span>ゲスト</span><strong data-booking-guests-summary=""></strong></div>
-<button data-booking-edit="" type="button">検索を編集する</button>
-</div>
 <!-- Amenitiz予約エンジンが予約ページに組み込まれています。 -->
-<div class="booking-engine__frame" data-booking-frame="" hidden="">
+<div class="booking-engine__frame">
 <div class="booking-consent" data-booking-consent=""><div><h2>オンライン予約を表示する</h2><p>フォームは Amenitiz によって提供され、独自の Cookie を使用する場合があります。ここで認証することも、新しいタブで直接開くこともできます。</p><button class="button" data-cookie-accept="" type="button">アメニティをロードする</button></div></div>
 <iframe data-cookie-src="https://bio-b-italyke.amenitiz.io/en/booking/room#DatesGuests-BE" loading="lazy" title="Bio&amp;B Italyke の予約エンジン Amenitiz"></iframe>
 </div>

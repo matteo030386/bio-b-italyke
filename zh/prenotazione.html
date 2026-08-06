@@ -71,48 +71,8 @@
 <h1 id="booking-title">预订住宿</h1>
 <p>选择您的住宿日期。可用性、价格和确认将由 Amenitiz 实时管理。</p>
 </div>
-<form class="booking-search" data-booking-search="">
-<div class="booking-search__intro">
-<p class="eyebrow">您的住宿</p>
-<h2>您想什么时候来？</h2>
-</div>
-<div class="booking-search__fields">
-<label class="booking-search__field">
-<span>我到达</span>
-<input data-booking-checkin="" name="checkin" required="" type="date"/>
-</label>
-<label class="booking-search__field">
-<span>离开</span>
-<input data-booking-checkout="" name="checkout" required="" type="date"/>
-</label>
-<label class="booking-search__field">
-<span>嘉宾</span>
-<select data-booking-guests="" name="guests">
-<option value="1">1 位客人</option>
-<option selected="" value="2">2位客人</option>
-<option value="3">3位客人</option>
-<option value="4">4位客人</option>
-<option value="5">5位客人</option>
-<option value="6">6位客人</option>
-<option value="7">7位客人</option>
-<option value="8">8位客人</option>
-</select>
-</label>
-<button class="booking-search__submit" type="submit">
-<span>检查空房情况</span>
-<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14M14 7l5 5-5 5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></svg>
-</button>
-</div>
-<p class="booking-search__note">继续加载 Amenitiz 安全引擎。此阶段不收取任何费用。</p>
-<p class="booking-search__error" data-booking-error="" hidden=""></p>
-</form>
-<div class="booking-selection" data-booking-selection="" hidden="">
-<div><span>选择入住</span><strong data-booking-dates=""></strong></div>
-<div><span>嘉宾</span><strong data-booking-guests-summary=""></strong></div>
-<button data-booking-edit="" type="button">编辑搜索</button>
-</div>
 <!-- Amenitiz 预订引擎并入预订页面。 -->
-<div class="booking-engine__frame" data-booking-frame="" hidden="">
+<div class="booking-engine__frame">
 <div class="booking-consent" data-booking-consent=""><div><h2>显示在线预订</h2><p>该表格由 Amenitiz 提供，可能使用其自己的 cookie。您可以在此处授权或直接在新选项卡中打开。</p><button class="button" data-cookie-accept="" type="button">加载阿曼尼蒂兹</button></div></div>
 <iframe data-cookie-src="https://bio-b-italyke.amenitiz.io/en/booking/room#DatesGuests-BE" loading="lazy" title="Bio&amp;B Italyke 的预订引擎 Amenitiz"></iframe>
 </div>
