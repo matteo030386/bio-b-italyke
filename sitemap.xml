@@ -1,68 +1,486 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.bb-italyke.com/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/"/>
+    <lastmod>2026-08-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.bb-italyke.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/"/>
+    <lastmod>2026-08-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.bb-italyke.com/zh/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/"/>
+    <lastmod>2026-08-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.bb-italyke.com/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/"/>
+    <lastmod>2026-08-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.bb-italyke.com/camere.html</loc>
-    <lastmod>2026-08-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/camere.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/camere.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/camere.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/camere.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/camere.html"/>
+    <lastmod>2026-08-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.bb-italyke.com/en/camere.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/camere.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/camere.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/camere.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/camere.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/camere.html"/>
+    <lastmod>2026-08-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.bb-italyke.com/zh/camere.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/camere.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/camere.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/camere.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/camere.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/camere.html"/>
+    <lastmod>2026-08-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.bb-italyke.com/ja/camere.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/camere.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/camere.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/camere.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/camere.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/camere.html"/>
+    <lastmod>2026-08-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.bb-italyke.com/esperienze.html</loc>
-    <lastmod>2026-08-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/esperienze.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/esperienze.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/esperienze.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/esperienze.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/esperienze.html"/>
+    <lastmod>2026-08-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.bb-italyke.com/en/esperienze.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/esperienze.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/esperienze.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/esperienze.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/esperienze.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/esperienze.html"/>
+    <lastmod>2026-08-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.bb-italyke.com/zh/esperienze.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/esperienze.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/esperienze.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/esperienze.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/esperienze.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/esperienze.html"/>
+    <lastmod>2026-08-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.bb-italyke.com/ja/esperienze.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/esperienze.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/esperienze.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/esperienze.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/esperienze.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/esperienze.html"/>
+    <lastmod>2026-08-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.bb-italyke.com/gruppi-eventi.html</loc>
-    <lastmod>2026-08-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/gruppi-eventi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/gruppi-eventi.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/gruppi-eventi.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/gruppi-eventi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/gruppi-eventi.html"/>
+    <lastmod>2026-08-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.bb-italyke.com/en/gruppi-eventi.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/gruppi-eventi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/gruppi-eventi.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/gruppi-eventi.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/gruppi-eventi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/gruppi-eventi.html"/>
+    <lastmod>2026-08-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.bb-italyke.com/zh/gruppi-eventi.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/gruppi-eventi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/gruppi-eventi.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/gruppi-eventi.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/gruppi-eventi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/gruppi-eventi.html"/>
+    <lastmod>2026-08-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.bb-italyke.com/ja/gruppi-eventi.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/gruppi-eventi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/gruppi-eventi.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/gruppi-eventi.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/gruppi-eventi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/gruppi-eventi.html"/>
+    <lastmod>2026-08-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.bb-italyke.com/territorio.html</loc>
-    <lastmod>2026-08-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/territorio.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/territorio.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/territorio.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/territorio.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/territorio.html"/>
+    <lastmod>2026-08-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.bb-italyke.com/en/territorio.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/territorio.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/territorio.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/territorio.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/territorio.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/territorio.html"/>
+    <lastmod>2026-08-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.bb-italyke.com/zh/territorio.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/territorio.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/territorio.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/territorio.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/territorio.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/territorio.html"/>
+    <lastmod>2026-08-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.bb-italyke.com/ja/territorio.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/territorio.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/territorio.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/territorio.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/territorio.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/territorio.html"/>
+    <lastmod>2026-08-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.bb-italyke.com/contatti.html</loc>
-    <lastmod>2026-08-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/contatti.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/contatti.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/contatti.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/contatti.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/contatti.html"/>
+    <lastmod>2026-08-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.bb-italyke.com/en/contatti.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/contatti.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/contatti.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/contatti.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/contatti.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/contatti.html"/>
+    <lastmod>2026-08-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.bb-italyke.com/zh/contatti.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/contatti.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/contatti.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/contatti.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/contatti.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/contatti.html"/>
+    <lastmod>2026-08-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.bb-italyke.com/ja/contatti.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/contatti.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/contatti.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/contatti.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/contatti.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/contatti.html"/>
+    <lastmod>2026-08-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.bb-italyke.com/prenotazione.html</loc>
-    <lastmod>2026-08-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/prenotazione.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/prenotazione.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/prenotazione.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/prenotazione.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/prenotazione.html"/>
+    <lastmod>2026-08-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.bb-italyke.com/en/prenotazione.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/prenotazione.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/prenotazione.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/prenotazione.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/prenotazione.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/prenotazione.html"/>
+    <lastmod>2026-08-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.bb-italyke.com/zh/prenotazione.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/prenotazione.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/prenotazione.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/prenotazione.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/prenotazione.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/prenotazione.html"/>
+    <lastmod>2026-08-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.bb-italyke.com/ja/prenotazione.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/prenotazione.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/prenotazione.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/prenotazione.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/prenotazione.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/prenotazione.html"/>
+    <lastmod>2026-08-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.bb-italyke.com/faq.html</loc>
-    <lastmod>2026-08-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/faq.html"/>
+    <lastmod>2026-08-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.bb-italyke.com/en/faq.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/faq.html"/>
+    <lastmod>2026-08-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.bb-italyke.com/zh/faq.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/faq.html"/>
+    <lastmod>2026-08-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.bb-italyke.com/ja/faq.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/faq.html"/>
+    <lastmod>2026-08-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.bb-italyke.com/privacy-policy.html</loc>
-    <lastmod>2026-08-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/privacy-policy.html"/>
+    <lastmod>2026-08-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.bb-italyke.com/en/privacy-policy.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/privacy-policy.html"/>
+    <lastmod>2026-08-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.bb-italyke.com/zh/privacy-policy.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/privacy-policy.html"/>
+    <lastmod>2026-08-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.bb-italyke.com/ja/privacy-policy.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/privacy-policy.html"/>
+    <lastmod>2026-08-06</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://www.bb-italyke.com/cookie-policy.html</loc>
-    <lastmod>2026-08-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/cookie-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/cookie-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/cookie-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/cookie-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/cookie-policy.html"/>
+    <lastmod>2026-08-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.bb-italyke.com/en/cookie-policy.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/cookie-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/cookie-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/cookie-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/cookie-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/cookie-policy.html"/>
+    <lastmod>2026-08-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.bb-italyke.com/zh/cookie-policy.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/cookie-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/cookie-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/cookie-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/cookie-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/cookie-policy.html"/>
+    <lastmod>2026-08-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.bb-italyke.com/ja/cookie-policy.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/cookie-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/cookie-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/cookie-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/cookie-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/cookie-policy.html"/>
+    <lastmod>2026-08-06</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://www.bb-italyke.com/sitemap.html</loc>
-    <lastmod>2026-08-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/sitemap.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/sitemap.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/sitemap.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/sitemap.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/sitemap.html"/>
+    <lastmod>2026-08-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.bb-italyke.com/en/sitemap.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/sitemap.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/sitemap.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/sitemap.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/sitemap.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/sitemap.html"/>
+    <lastmod>2026-08-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.bb-italyke.com/zh/sitemap.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/sitemap.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/sitemap.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/sitemap.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/sitemap.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/sitemap.html"/>
+    <lastmod>2026-08-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.bb-italyke.com/ja/sitemap.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/sitemap.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/sitemap.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/sitemap.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/sitemap.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/sitemap.html"/>
+    <lastmod>2026-08-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>

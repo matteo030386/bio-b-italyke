@@ -1,5 +1,101 @@
 document.documentElement.classList.add("js");
 
+const siteLanguage = document.documentElement.lang || "it";
+const interfaceCopy = {
+  it: {
+    cookieLabel: "Preferenze cookie",
+    cookieTitle: "La tua privacy, con chiarezza",
+    cookieText: "Italyke usa solo funzioni tecniche. Il modulo di prenotazione Amenitiz viene caricato soltanto con il tuo consenso e può usare cookie propri.",
+    cookieLink: "Leggi la cookie policy",
+    necessary: "solo necessari",
+    accept: "accetta Amenitiz",
+    dateError: "La partenza deve essere successiva alla data di arrivo.",
+    contactIntro: "Buongiorno, vorrei inviare una richiesta per Bio&B Italyke.",
+    notProvided: "Non indicato",
+    toDefine: "Da definire",
+    message: "Messaggio:",
+    openingWhatsapp: "Sto aprendo WhatsApp con la richiesta compilata.",
+    phone: "Telefono",
+    arrival: "Arrivo",
+    departure: "Partenza",
+    guests: "Ospiti",
+    interest: "Interesse",
+  },
+  en: {
+    cookieLabel: "Cookie preferences",
+    cookieTitle: "Your privacy, clearly explained",
+    cookieText: "Italyke only uses essential functions. The Amenitiz booking form loads only with your consent and may use its own cookies.",
+    cookieLink: "Read the cookie policy",
+    necessary: "essential only",
+    accept: "accept Amenitiz",
+    dateError: "The departure date must be later than the arrival date.",
+    contactIntro: "Hello, I would like to send an enquiry to Bio&B Italyke.",
+    notProvided: "Not provided",
+    toDefine: "To be confirmed",
+    message: "Message:",
+    openingWhatsapp: "Opening WhatsApp with your completed enquiry.",
+    phone: "Phone",
+    arrival: "Arrival",
+    departure: "Departure",
+    guests: "Guests",
+    interest: "Interest",
+  },
+  "zh-Hans": {
+    cookieLabel: "Cookie 设置",
+    cookieTitle: "清晰透明的隐私说明",
+    cookieText: "Italyke 仅使用必要功能。Amenitiz 预订表单只有在您同意后才会加载，并可能使用其自己的 Cookie。",
+    cookieLink: "阅读 Cookie 政策",
+    necessary: "仅必要项",
+    accept: "接受 Amenitiz",
+    dateError: "退房日期必须晚于入住日期。",
+    contactIntro: "您好，我想向 Bio&B Italyke 咨询。",
+    notProvided: "未填写",
+    toDefine: "待确认",
+    message: "留言：",
+    openingWhatsapp: "正在打开 WhatsApp 并填写您的咨询内容。",
+    phone: "电话",
+    arrival: "入住",
+    departure: "退房",
+    guests: "客人",
+    interest: "咨询项目",
+  },
+  ja: {
+    cookieLabel: "Cookie設定",
+    cookieTitle: "プライバシーについて、わかりやすく",
+    cookieText: "Italykeでは必要な機能のみを使用します。Amenitizの予約フォームは同意後に読み込まれ、独自のCookieを使用する場合があります。",
+    cookieLink: "Cookieポリシーを読む",
+    necessary: "必要なもののみ",
+    accept: "Amenitizを許可",
+    dateError: "チェックアウト日はチェックイン日より後の日付を選択してください。",
+    contactIntro: "Bio&B Italykeについて問い合わせを希望します。",
+    notProvided: "未入力",
+    toDefine: "未定",
+    message: "メッセージ：",
+    openingWhatsapp: "入力内容を反映してWhatsAppを開いています。",
+    phone: "電話",
+    arrival: "チェックイン",
+    departure: "チェックアウト",
+    guests: "宿泊人数",
+    interest: "ご希望",
+  },
+};
+const copy = interfaceCopy[siteLanguage] || interfaceCopy.it;
+const siteLocale = { it: "it-IT", en: "en-GB", "zh-Hans": "zh-CN", ja: "ja-JP" }[siteLanguage] || "it-IT";
+
+const siteFooter = document.querySelector(".site-footer");
+if (siteFooter && !siteFooter.querySelector(".language-switcher")) {
+  const pageName = window.location.pathname.split("/").filter(Boolean).pop() || "index.html";
+  const switcher = document.createElement("nav");
+  switcher.className = "language-switcher";
+  switcher.setAttribute("aria-label", siteLanguage === "en" ? "Language selection" : "Selezione lingua");
+  switcher.innerHTML = `
+    <a href="${pageName}"${siteLanguage === "it" ? ' aria-current="page"' : ""}>IT</a>
+    <a href="en/${pageName}"${siteLanguage === "en" ? ' aria-current="page"' : ""}>EN</a>
+    <a href="zh/${pageName}"${siteLanguage === "zh" ? ' aria-current="page"' : ""}>中文</a>
+    <a href="ja/${pageName}"${siteLanguage === "ja" ? ' aria-current="page"' : ""}>日本語</a>`;
+  siteFooter.append(switcher);
+}
+
 const COOKIE_CONSENT_KEY = "italyke-cookie-consent";
 
 const getCookieConsent = () => {
@@ -27,14 +123,14 @@ const loadOptionalContent = () => {
 
 const cookieBanner = document.createElement("aside");
 cookieBanner.className = "cookie-banner";
-cookieBanner.setAttribute("aria-label", "Preferenze cookie");
+cookieBanner.setAttribute("aria-label", copy.cookieLabel);
 cookieBanner.setAttribute("role", "dialog");
 cookieBanner.innerHTML = `
-  <h2>La tua privacy, con chiarezza</h2>
-  <p>Italyke usa solo funzioni tecniche. Il modulo di prenotazione Amenitiz viene caricato soltanto con il tuo consenso e può usare cookie propri. <a href="cookie-policy.html">Leggi la cookie policy</a>.</p>
+  <h2>${copy.cookieTitle}</h2>
+  <p>${copy.cookieText} <a href="cookie-policy.html">${copy.cookieLink}</a>.</p>
   <div class="cookie-banner__actions">
-    <button class="button" type="button" data-cookie-reject>solo necessari</button>
-    <button class="button button--accept" type="button" data-cookie-accept>accetta Amenitiz</button>
+    <button class="button" type="button" data-cookie-reject>${copy.necessary}</button>
+    <button class="button button--accept" type="button" data-cookie-accept>${copy.accept}</button>
   </div>`;
 document.body.append(cookieBanner);
 
@@ -66,6 +162,68 @@ document.addEventListener("click", (event) => {
 const initialCookieConsent = getCookieConsent();
 if (initialCookieConsent === "accepted") loadOptionalContent();
 if (initialCookieConsent) closeCookieBanner();
+
+const bookingSearch = document.querySelector("[data-booking-search]");
+
+if (bookingSearch) {
+  const checkin = bookingSearch.querySelector("[data-booking-checkin]");
+  const checkout = bookingSearch.querySelector("[data-booking-checkout]");
+  const guests = bookingSearch.querySelector("[data-booking-guests]");
+  const error = bookingSearch.querySelector("[data-booking-error]");
+  const selection = document.querySelector("[data-booking-selection]");
+  const frame = document.querySelector("[data-booking-frame]");
+  const dateSummary = document.querySelector("[data-booking-dates]");
+  const guestSummary = document.querySelector("[data-booking-guests-summary]");
+  const editButton = document.querySelector("[data-booking-edit]");
+  const amenitizLanguage = siteLanguage === "en" ? "en" : "it";
+  const amenitizUrl = `https://bio-b-italyke.amenitiz.io/${amenitizLanguage}/booking/room#DatesGuests-BE`;
+  const toInputDate = (date) => date.toISOString().slice(0, 10);
+  const today = new Date();
+  const tomorrow = new Date(today);
+  tomorrow.setDate(today.getDate() + 1);
+
+  checkin.min = toInputDate(today);
+  checkout.min = toInputDate(tomorrow);
+  if (!checkin.value) checkin.value = toInputDate(today);
+  if (!checkout.value) checkout.value = toInputDate(tomorrow);
+
+  checkin.addEventListener("change", () => {
+    if (!checkin.value) return;
+    const nextDay = new Date(`${checkin.value}T12:00:00`);
+    nextDay.setDate(nextDay.getDate() + 1);
+    checkout.min = toInputDate(nextDay);
+    if (!checkout.value || checkout.value <= checkin.value) checkout.value = toInputDate(nextDay);
+  });
+
+  bookingSearch.addEventListener("submit", (event) => {
+    event.preventDefault();
+    if (!checkin.value || !checkout.value || checkout.value <= checkin.value) {
+      error.textContent = copy.dateError;
+      error.hidden = false;
+      return;
+    }
+
+    error.hidden = true;
+    const formatDate = (value) => new Intl.DateTimeFormat(siteLocale, { day: "numeric", month: "long", year: "numeric" }).format(new Date(`${value}T12:00:00`));
+    dateSummary.textContent = `${formatDate(checkin.value)} — ${formatDate(checkout.value)}`;
+    guestSummary.textContent = guests.options[guests.selectedIndex].textContent;
+    bookingSearch.hidden = true;
+    selection.hidden = false;
+    frame.hidden = false;
+    setCookieConsent("accepted");
+    closeCookieBanner();
+    loadOptionalContent();
+    const iframe = frame.querySelector("iframe");
+    if (iframe && !iframe.getAttribute("src")) iframe.setAttribute("src", amenitizUrl);
+    frame.scrollIntoView({ behavior: prefersReducedMotion.matches ? "auto" : "smooth", block: "start" });
+  });
+
+  editButton?.addEventListener("click", () => {
+    bookingSearch.hidden = false;
+    selection.hidden = true;
+    bookingSearch.scrollIntoView({ behavior: prefersReducedMotion.matches ? "auto" : "smooth", block: "center" });
+  });
+}
 
 document.querySelectorAll("[data-video-open]").forEach((button) => {
   button.addEventListener("click", () => {
@@ -418,7 +576,7 @@ if (worldClocks.length) {
       if (!timeZone) return;
 
       if (!clockFormatters.has(timeZone)) {
-        clockFormatters.set(timeZone, new Intl.DateTimeFormat("it-IT", {
+        clockFormatters.set(timeZone, new Intl.DateTimeFormat(siteLocale, {
           timeZone,
           hour: "2-digit",
           minute: "2-digit",
@@ -471,17 +629,17 @@ if (contactForm instanceof HTMLFormElement) {
     const data = new FormData(contactForm);
     const get = (name) => String(data.get(name) || "").trim();
     const whatsappLines = [
-      "Buongiorno, vorrei inviare una richiesta per Bio&B Italyke.",
+      copy.contactIntro,
       "",
       `Nome: ${get("nome")}`,
       `Email: ${get("email")}`,
-      `Telefono: ${get("telefono") || "Non indicato"}`,
-      `Arrivo: ${get("arrivo") || "Da definire"}`,
-      `Partenza: ${get("partenza") || "Da definire"}`,
-      `Ospiti: ${get("ospiti") || "Da definire"}`,
-      `Interesse: ${get("interesse") || "Da definire"}`,
+      `${copy.phone}: ${get("telefono") || copy.notProvided}`,
+      `${copy.arrival}: ${get("arrivo") || copy.toDefine}`,
+      `${copy.departure}: ${get("partenza") || copy.toDefine}`,
+      `${copy.guests}: ${get("ospiti") || copy.toDefine}`,
+      `${copy.interest}: ${get("interesse") || copy.toDefine}`,
       "",
-      "Messaggio:",
+      copy.message,
       get("messaggio"),
     ];
 
@@ -489,7 +647,7 @@ if (contactForm instanceof HTMLFormElement) {
     const status = contactForm.querySelector("[data-form-status]");
 
     if (status) {
-      status.textContent = "Sto aprendo WhatsApp con la richiesta compilata.";
+      status.textContent = copy.openingWhatsapp;
     }
 
     window.open(whatsappUrl, "_blank", "noopener");

@@ -22,6 +22,7 @@ Sito statico per Bio&B Italyke, country house biosostenibile a Viterbo, sviluppa
 - `sitemap.html`, `sitemap.xml`: mappa navigabile del sito e indice per i motori di ricerca.
 - `prenotazione.html`: pagina dedicata al booking engine Amenitiz in iframe.
 - `prenota.html`: copia mantenuta per compatibilita con eventuali link precedenti.
+- `en/`, `zh/`, `ja/`: versioni complete rispettivamente in inglese, cinese semplificato e giapponese, con la stessa struttura di pagine della versione italiana.
 
 ## Asset principali
 
@@ -70,6 +71,9 @@ Sito statico per Bio&B Italyke, country house biosostenibile a Viterbo, sviluppa
 - Sezione massaggi in homepage con otto trattamenti disponibili, senza riferimenti al fornitore esterno.
 - Sezione social editoriale in homepage con invito a fotografare il soggiorno e taggare `@bbitalyke`, senza widget o script esterni.
 - Layout responsive mobile-first.
+- Selettore lingua testuale `IT · EN · 中文 · 日本語` nel footer e nell'app colazione, senza bandiere.
+- URL multilingua separati, canonical dedicati, collegamenti `hreflang` reciproci e sitemap XML con tutte le varianti linguistiche.
+- Font e spaziature specifici per cinese e giapponese; cookie, contatti WhatsApp, booking e app colazione localizzati.
 
 ## Pubblicazione
 
@@ -107,6 +111,7 @@ GitHub Pages ricostruira automaticamente il sito dopo il push.
 - Dopo modifiche a CSS, JavaScript, video o immagini hero, aggiornare la query anti-cache nei riferimenti HTML, per esempio `?v=YYYYMMDD-descrizione`.
 - Il video hero della homepage usa una sorgente mobile verticale e una sorgente desktop in `index.html`; mantenere `movflags +faststart`, profilo H.264 compatibile e tag colore `bt709` nelle versioni web per non peggiorare l'avvio su mobile e iOS.
 - Canonical, robots, sitemap e dati strutturati sono allineati al dominio principale `https://www.bb-italyke.com/`.
+- Quando cambia un testo o un collegamento di navigazione, aggiornare anche le pagine corrispondenti in `en/`, `zh/` e `ja/` e mantenere coerenti gli `hreflang`.
 - Le immagini del vecchio sito non selezionate sono escluse dal repository tramite `.gitignore`.
 - I video originali `assets/video/italyke-sponsor-hero.mp4` e `assets/video/italyke-sponsor-mobile.mp4` restano come sorgenti; il sito carica le versioni web `*-web.mp4`.
 - Per cambiare l'URL Amenitiz, aggiornare iframe e link fallback in `prenotazione.html` e, se necessario, anche in `prenota.html`.
@@ -119,6 +124,7 @@ GitHub Pages ricostruira automaticamente il sito dopo il push.
 - Video homepage: su desktop resta la versione Topaz esistente; su smartphone viene caricato il montaggio verticale dedicato di circa 40 secondi, stabilizzato con Topaz, senza la clip del pergolato, riprodotto a velocità naturale, con dissolvenze incrociate da 0,7 secondi e color grading più desaturato e leggermente sottoesposto, in H.264 BT.709 con `faststart`.
 - Mobile: le sezioni con tre immagini/card sono verticali, senza scorrimento laterale.
 - Booking Amenitiz: header scuro dedicato con controlli bianchi.
+- Sito multilingua predisposto in italiano, inglese, cinese semplificato e giapponese; Amenitiz usa l'interfaccia inglese nelle versioni cinese e giapponese.
 
 ## Verifiche recenti
 

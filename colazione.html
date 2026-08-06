@@ -24,6 +24,10 @@
       .brand img{display:block;width:118px;height:auto;filter:brightness(0) invert(1)}
       .back-link{display:inline-flex;align-items:center;gap:10px;color:rgba(255,255,255,.82);font-size:.7rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase}
       .back-link svg{width:19px}
+      .app-languages{display:flex;align-items:center;margin-left:auto;margin-right:24px}
+      .app-languages a{position:relative;padding:6px 8px;color:rgba(255,255,255,.55);font-size:.62rem;font-weight:700;letter-spacing:.06em}
+      .app-languages a+a::before{position:absolute;left:0;color:rgba(255,255,255,.22);content:"·"}
+      .app-languages a[aria-current="page"]{color:var(--white)}
       .hero{position:relative;overflow:hidden;padding:clamp(54px,8vw,96px) 20px clamp(94px,12vw,145px);background:var(--ink);color:var(--white);text-align:center}
       .hero::before{content:"";position:absolute;inset:auto auto -190px 50%;width:620px;height:420px;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle,rgba(153,169,132,.25),transparent 68%);filter:blur(8px)}
       .hero__inner{position:relative;max-width:880px;margin:auto}
@@ -94,13 +98,19 @@
       .review-edit{padding:0 20px;border:1px solid var(--line);background:transparent}
       .review-send{border:0;background:var(--sage-dark);color:var(--white)}
       @media(min-width:720px){.guest-grid{grid-template-columns:1.2fr 1fr 1fr}.menu{grid-template-columns:repeat(2,minmax(0,1fr))}.order-bar{padding-block:15px}.send-order{min-width:330px}}
-      @media(max-width:719px){.app-header{min-height:66px}.brand img{width:100px}.back-link span{display:none}.hero{padding-top:48px}.order{margin-bottom:140px}.menu-card__count{display:none}.product{padding:13px 0}.send-order{flex:1;padding-inline:16px}.order-total strong{font-size:1.18rem}.order-review__head,.order-review__body{padding-inline:19px}.review-details{grid-template-columns:1fr}.order-review__actions{grid-template-columns:1fr;padding-inline:19px}.review-edit{order:2}.review-send{order:1}}
+      @media(max-width:719px){.app-header{min-height:66px}.brand img{width:100px}.back-link{display:none}.app-languages{margin-right:0}.app-languages a{padding-inline:7px}.hero{padding-top:48px}.order{margin-bottom:140px}.menu-card__count{display:none}.product{padding:13px 0}.send-order{flex:1;padding-inline:16px}.order-total strong{font-size:1.18rem}.order-review__head,.order-review__body{padding-inline:19px}.review-details{grid-template-columns:1fr}.order-review__actions{grid-template-columns:1fr;padding-inline:19px}.review-edit{order:2}.review-send{order:1}}
       @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
     </style>
+      <link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/colazione.html">
+    <link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/colazione.html">
+    <link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/colazione.html">
+    <link rel="alternate" hreflang="ja" href="https://www.bb-italyke.com/ja/colazione.html">
+    <link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/colazione.html">
   </head>
   <body>
     <header class="app-header">
       <a class="brand" href="index.html" aria-label="Bio&amp;B Italyke — homepage"><img src="assets/img/logo.png" alt="Bio&amp;B Italyke"></a>
+      <nav class="app-languages" aria-label="Selezione lingua"><a href="colazione.html" aria-current="page">IT</a><a href="en/colazione.html">EN</a><a href="zh/colazione.html">中文</a><a href="ja/colazione.html">日本語</a></nav>
       <a class="back-link" href="camere.html#colazione"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M19 12H5m5-5-5 5 5 5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>torna alla colazione</span></a>
     </header>
 
