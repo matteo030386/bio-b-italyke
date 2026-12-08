@@ -11,7 +11,7 @@ Sito statico per Bio&B Italyke, country house biosostenibile a Viterbo, sviluppa
 ## Struttura pagine
 
 - `index.html`: homepage con video hero, sezioni principali, CTA prenotazione e racconto visuale social.
-- `antiqua.html`: seconda struttura del gruppo, un appartamento nel centro storico di Viterbo con terrazza, galleria e richiesta diretta. Disponibile in italiano, inglese e cinese semplificato.
+- `antiqua.html`: seconda struttura del gruppo, un appartamento nel centro storico di Viterbo con terrazza, galleria, prenotazione condivisa e contatti diretti. Disponibile in italiano, inglese e cinese semplificato.
 - `camere.html`: camere, servizi, slider immagini e colazione bio.
 - `esperienze.html`: esperienze, vasca, sapori locali, benessere e CTA finale.
 - `colazione.html`: app ospiti per comporre la colazione, controllare la distinta e inviare l'ordine via WhatsApp.
@@ -66,7 +66,7 @@ Sito statico per Bio&B Italyke, country house biosostenibile a Viterbo, sviluppa
 - Booking engine Amenitiz incorporato in `prenotazione.html`.
 - Fallback link per aprire Amenitiz in nuova scheda.
 - Form contatti che apre WhatsApp con dati del modulo gia compilati.
-- Bio&B Antiqua ha richieste di disponibilità e tariffe dedicate via WhatsApp ed email. Gli orari di arrivo e partenza si confermano al contatto.
+- Bio&B Antiqua usa la stessa pagina di prenotazione Amenitiz di Bio&B Italyke in ogni lingua disponibile. WhatsApp ed email restano disponibili per preventivi e informazioni sul soggiorno.
 - Font locali Cormorant Infant e Italiana, ispirati alla direzione tipografica di Poderaccio Bolsena.
 - Banner preferenze che carica il booking Amenitiz solo dopo il consenso.
 - FAQ con dati strutturati `FAQPage` e nuove pagine informative collegate nel footer.
