@@ -484,4 +484,34 @@
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
+  <url>
+    <loc>https://www.bb-italyke.com/antiqua.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/antiqua.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/antiqua.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/antiqua.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/antiqua.html"/>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.bb-italyke.com/en/antiqua.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/antiqua.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/antiqua.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/antiqua.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/antiqua.html"/>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.bb-italyke.com/zh/antiqua.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.bb-italyke.com/antiqua.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bb-italyke.com/en/antiqua.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.bb-italyke.com/zh/antiqua.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bb-italyke.com/antiqua.html"/>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>

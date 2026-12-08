@@ -11,6 +11,7 @@ Sito statico per Bio&B Italyke, country house biosostenibile a Viterbo, sviluppa
 ## Struttura pagine
 
 - `index.html`: homepage con video hero, sezioni principali, CTA prenotazione e racconto visuale social.
+- `antiqua.html`: seconda struttura del gruppo, un appartamento nel centro storico di Viterbo con terrazza, galleria e richiesta diretta. Disponibile in italiano, inglese e cinese semplificato.
 - `camere.html`: camere, servizi, slider immagini e colazione bio.
 - `esperienze.html`: esperienze, vasca, sapori locali, benessere e CTA finale.
 - `colazione.html`: app ospiti per comporre la colazione, controllare la distinta e inviare l'ordine via WhatsApp.
@@ -22,7 +23,7 @@ Sito statico per Bio&B Italyke, country house biosostenibile a Viterbo, sviluppa
 - `sitemap.html`, `sitemap.xml`: mappa navigabile del sito e indice per i motori di ricerca.
 - `prenotazione.html`: pagina dedicata al booking engine Amenitiz in iframe.
 - `prenota.html`: copia mantenuta per compatibilita con eventuali link precedenti.
-- `en/`, `zh/`, `ja/`: versioni complete rispettivamente in inglese, cinese semplificato e giapponese, con la stessa struttura di pagine della versione italiana.
+- `en/`, `zh/`, `ja/`: versioni in inglese, cinese semplificato e giapponese. La navigazione giapponese rimanda alla pagina inglese di Antiqua.
 
 ## Asset principali
 
@@ -42,6 +43,7 @@ Sito statico per Bio&B Italyke, country house biosostenibile a Viterbo, sviluppa
 - `assets/img/logo.png`: logo usato nel menu e nel footer.
 - `assets/img/sito-pubblicato/Immagini def/`: immagini selezionate usate nelle pagine.
 - `assets/img/optimized/`: versioni WebP leggere e responsive delle immagini effettivamente caricate dal sito (`720w`, `1100w`, `1400w`).
+- `assets/img/antiqua/`: foto originali della [galleria Wix di Bio&B Antiqua](https://sbruzzico.wixsite.com/italykeorganicfarm/bbantiqua), ottimizzate in WebP responsive, e anteprima Open Graph.
 - `assets/img/seo/`: immagini Open Graph 1200x630 per anteprime social e SEO.
 - `assets/img/generated/`: visuali editoriali generate a partire dalle fotografie reali di Italyke e della Tuscia.
 - `assets/video/`: sorgenti video hero, versioni web leggere e poster homepage.
@@ -64,6 +66,7 @@ Sito statico per Bio&B Italyke, country house biosostenibile a Viterbo, sviluppa
 - Booking engine Amenitiz incorporato in `prenotazione.html`.
 - Fallback link per aprire Amenitiz in nuova scheda.
 - Form contatti che apre WhatsApp con dati del modulo gia compilati.
+- Bio&B Antiqua ha richieste di disponibilità e tariffe dedicate via WhatsApp ed email. Gli orari di arrivo e partenza si confermano al contatto.
 - Font locali Cormorant Infant e Italiana, ispirati alla direzione tipografica di Poderaccio Bolsena.
 - Banner preferenze che carica il booking Amenitiz solo dopo il consenso.
 - FAQ con dati strutturati `FAQPage` e nuove pagine informative collegate nel footer.
@@ -118,7 +121,8 @@ GitHub Pages ricostruira automaticamente il sito dopo il push.
 
 ## Ultimo stato pubblicato
 
-- Ultimo intervento pubblicato: nuova sezione social editoriale con visuale del giardino, smartphone e ricordi della Tuscia.
+- Bio&B Antiqua: nuova pagina editoriale, richiamo nelle homepage italiana, inglese e cinese, link nei menu e nelle sitemap.
+- La homepage include una sezione social editoriale con visuale del giardino, smartphone e ricordi della Tuscia.
 - Cache busting montaggio mobile homepage: `v=20260805-mobile-topaz-v5`; il video desktop mantiene `v=20260805-cinematic-balanced`.
 - Immagini: base WebP ridotte a circa 4.7 MB totali e varianti responsive `720w`/`1100w`/`1400w` collegate agli HTML.
 - Video homepage: su desktop resta la versione Topaz esistente; su smartphone viene caricato il montaggio verticale dedicato di circa 40 secondi, stabilizzato con Topaz, senza la clip del pergolato, riprodotto a velocità naturale, con dissolvenze incrociate da 0,7 secondi e color grading più desaturato e leggermente sottoesposto, in H.264 BT.709 con `faststart`.

@@ -574,7 +574,7 @@ select {
   padding: 110px 64px 42px;
   border-radius: 38px;
   color: var(--white);
-  overflow: hidden;
+  overflow: auto;
 }
 
 .site-menu__side {
@@ -630,8 +630,8 @@ select {
 
 .site-menu__nav {
   display: grid;
-  align-content: center;
-  gap: 22px;
+  align-content: safe center;
+  gap: clamp(8px, 2svh, 22px);
 }
 
 .site-menu__nav a {
@@ -2449,6 +2449,10 @@ html[lang="ja"] .eyebrow {
   animation-delay: 225ms;
 }
 
+.nav-open .site-menu__nav a:nth-child(7) {
+  animation-delay: 270ms;
+}
+
 @keyframes menuItemIn {
   from {
     opacity: 0;
@@ -3122,5 +3126,78 @@ html[lang="ja"] .eyebrow {
   .footer-legal,
   .footer-socials {
     justify-content: center;
+  }
+}
+
+
+/* Bio&B Antiqua */
+.antiqua-hero .page-hero__image {
+  object-position: center 54%;
+}
+
+.antiqua-anchor {
+  scroll-margin-top: var(--header);
+}
+
+.antiqua-preview {
+  background: var(--stone);
+}
+
+.antiqua-gallery {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(16px, 2.4vw, 36px);
+}
+
+.antiqua-gallery figure {
+  margin: 0;
+}
+
+.antiqua-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.antiqua-gallery figcaption {
+  margin-top: 12px;
+  color: var(--earth);
+  font-size: 0.9rem;
+}
+
+.antiqua-facts-title {
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+}
+
+.antiqua-facts {
+  margin: 20px 0 0;
+  border-top: 1px solid var(--line);
+}
+
+.antiqua-facts div {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.antiqua-facts dt {
+  font-weight: 600;
+}
+
+.antiqua-facts dd {
+  margin: 4px 0 0;
+  color: var(--earth);
+}
+
+@media (max-width: 1000px) {
+  .antiqua-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .antiqua-gallery {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
